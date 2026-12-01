@@ -78,8 +78,6 @@ Pada tahap awal, dilakukan perencanaan pembagian alamat IP dari blok `10.77.0.0/
 4. `10.77.4.128/30` (Link Gendou – Shigeru)
 5. `10.77.4.80/29` (Switch-Monolith — Armisael)
 
-![Pohon IP Soal 1]()
-
 ---
 
 ## Soal 2
@@ -185,11 +183,10 @@ iface eth4 inet static
 # Toji (eth0: 10.77.4.166/30, eth1: 10.77.4.73/29)
 ```
 
-### Bukti Verifikasi (`ip -br a` dan Ping Antar-Router)
+### Bukti Verifikasi (`ip -br a`)
 
-![Hasil ip -br di Router]()
+![alt text](asset/image-1.png)
 
-![Hasil Ping Dua Ujung Link Antar-Router]()
 
 ---
 
@@ -289,7 +286,7 @@ EOF
 chmod +x /root/soal3_tes.sh && /root/soal3_tes.sh
 ```
 
-![Hasil Ping Armisael ke Lilith, Sachiel, dan Comm-Net]()
+![alt text](image-1.png)
 
 ---
 
@@ -328,11 +325,9 @@ EOF
 chmod +x /root/soal4_tes.sh && /root/soal4_tes.sh
 ```
 
-### Bukti Verifikasi (Ping Internet & Counter NAT di Gendou)
+### Bukti Verifikasi (Counter NAT di Gendou)
 
-![Hasil Ping 8.8.8.8 dan deb.debian.org dari Armisael dan Lilith]()
-
-![Counter Rule NAT POSTROUTING di Gendou]()
+![alt text](asset/image-3.png)
 
 ---
 
@@ -407,11 +402,9 @@ EOF
 chmod +x /root/gendo.sh && /root/gendo.sh
 ```
 
-### Bukti Verifikasi (`iptables -S` di Gendou & Ping `8.8.8.8` dari Armisael)
+### Bukti Verifikasi (Ping `8.8.8.8` dari Armisael)
 
-![Output iptables -S di Gendou]()
-
-![Hasil Ping 8.8.8.8 dari Armisael]()
+![Jarkom-Modul-5-2026-K-27/asset/image-4.png](asset/image-4.png)
 
 ---
 
@@ -464,7 +457,7 @@ EOF
 chmod +x /root/soal6_tes.sh && /root/soal6_tes.sh
 ```
 
-![Output ip -br dan Ping Gateway di Unit-01]()
+![alt text](image-2.png)
 
 ---
 
@@ -524,11 +517,11 @@ chmod +x /root/soal7_tes.sh && /root/soal7_tes.sh
 
 ### Bukti Pesan Diterima di Tiap Node MAGI
 
-![Log Pesan di Magi-Casper]()
+![Jarkom-Modul-5-2026-K-27/asset/image-6.png](asset/image-6.png)
 
-![Log Pesan di Magi-Balthasar (5000 dan 5001)]()
+![!\[Log Pesan di Magi-Balthasar (5000 dan 5001)\]()](asset/image-7.png)
 
-![Log Pesan di Magi-Melchior]()
+![!\[Log Pesan di Magi-Melchior\]()](asset/image-8.png)
 
 ---
 
@@ -591,7 +584,7 @@ EOF
 chmod +x /root/soal8_tes.sh && /root/soal8_tes.sh
 ```
 
-![Hasil Pengujian nc dari Lilith ke Pen-Pen dan Tokyo3-Core]()
+![Jarkom-Modul-5-2026-K-27/asset/image-10.png](asset/image-10.png)
 
 ---
 
@@ -623,7 +616,7 @@ chmod +x /root/soal9.sh && /root/soal9.sh
 
 ### Bukti Verifikasi (Ping Lilith ke Armisael)
 
-![Hasil Ping Lilith ke Armisael Setelah Perbaikan]()
+![alt text](image-3.png)
 
 ---
 
@@ -660,11 +653,6 @@ EOF
 chmod +x /root/soal10.sh && /root/soal10.sh
 ```
 
-### Bukti Verifikasi (Ping `8.8.8.8` dari Unit-01 & NAT Gendou)
-
-![Hasil Ping 8.8.8.8 dari Unit-01]()
-
-![Output iptables -t nat -L POSTROUTING -v -n di Gendou]()
 
 ## Soal 11 — Casper Harus Jadi Hantu
 
